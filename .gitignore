@@ -1,0 +1,26 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Model cache
+models/
+*.bin
+*.pt
+
+# Environment variables
+.env
+
+# HuggingFace cache
+.cache/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
